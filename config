@@ -1,0 +1,13 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/djbroorajput-oss/groxian.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[remote "base_origin"]
+	url = https://github.com/rajm81984-arch/frogtocode.git
+	fetch = +refs/heads/*:refs/remotes/base_origin/*
